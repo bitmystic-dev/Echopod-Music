@@ -1,4 +1,4 @@
-name: Build Final Release
+name: Build Final Release (Custom Script)
 
 on:
   workflow_dispatch:
