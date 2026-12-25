@@ -1,4 +1,4 @@
-name: Build debug APK
+name: Build debug APK (Custom Script)
 on:
   workflow_dispatch:
 
